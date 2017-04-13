@@ -20,5 +20,5 @@ We have decided to meet at the uni every Monday, Wednesday and Friday at 11am.
 We kick them out
 
 # Team members roles
-Ben Colvin - Role 1
+Ben Colvin - Role 1 <br>
 Jack Gillies - Role 2
