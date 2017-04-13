@@ -15,3 +15,6 @@ Our team has decided to communicate through emails and Skype calls.
 # Meeting arrangements
 We have decided to meet at the uni every Monday, Wednesday and Friday at 11am.
 ### if a team member cannot attend a meeting, the rest of the team should be notified 24 hours prior so there is time for a reschedule. 
+
+# What if a team member is not working effectively?
+We kick them out
