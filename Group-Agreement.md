@@ -11,3 +11,6 @@ jackgillies -
 
 # Method of Communication
 Our team has decided to communicate through emails and Skype calls.
+
+# Meeting arrangements
+We have decided to meet at the uni every Monday, Wednesday and Friday at 11am.
