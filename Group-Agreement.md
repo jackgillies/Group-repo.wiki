@@ -18,3 +18,7 @@ We have decided to meet at the uni every Monday, Wednesday and Friday at 11am.
 
 # What if a team member is not working effectively?
 We kick them out
+
+# Team members roles
+Ben Colvin - Role 1
+Jack Gillies - Role 2
