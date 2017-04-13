@@ -4,7 +4,7 @@ Ben Colvin
 benjamin.colvin@my.jcu.edu.au
 bencolvin
 
-Jack Gillies:
-0487 093 362:
-jack.gillies@my.jcu.edu.au:
-jackgillies:
+Jack Gillies - 
+0487 093 362 - 
+jack.gillies@my.jcu.edu.au - 
+jackgillies - 
